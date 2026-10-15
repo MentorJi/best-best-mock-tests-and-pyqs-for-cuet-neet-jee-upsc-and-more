@@ -1,4 +1,4 @@
-# MentorJi - Best Place for your exam preparation. Live Batches, Courses, Mock Tests, 1-1 Tuition, Doubt Sessions & Much More
+# MentorJi - Best Place for your exam preparation. Live Batches, Courses, Mock Tests, 1-1 Tuition, Doubt Sessions & Much More.
 
 ![MentorJi Logo](https://mentorji.live/store/1/light-170w-40h.png)
 
