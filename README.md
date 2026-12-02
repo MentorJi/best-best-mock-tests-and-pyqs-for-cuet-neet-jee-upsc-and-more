@@ -1,6 +1,6 @@
 # MentorJi - Best Place for your exam preparation. Live Batches, Courses, Mock Tests, 1-1 Tuition, Doubt Sessions & Much More.
 
-Welcome to MentorJi - Your Ultimate Learning Partner! 🚀
+Welcome to MentorJi by Liveupx.com - Your Ultimate Learning Partner! 🚀
 
 ## 📚 OUR VISION
 At MentorJi, Our vision is simple yet profound:
